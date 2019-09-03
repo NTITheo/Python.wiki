@@ -16,3 +16,9 @@ string "förkortningen för sträng är str" behäver dubbel eller enkel fnuttar
    "firstName"
 integer heltal förkortning int
 booleah boolesk, sant eller falskt förkortning bool
+
+fel
+
+undantags då man kör
+
+syntaxerror skrivfel
