@@ -22,3 +22,5 @@ fel
 undantags då man kör
 
 syntaxerror skrivfel
+
+funktion utmärkes med dubbelfnuttar
